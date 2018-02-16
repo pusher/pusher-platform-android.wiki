@@ -1,6 +1,6 @@
 # Proposal (WIP)
 
-To facilitate automatic deployment we are using the [gitflow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) process.
+To facilitate automatic deployment we are using the [gitflow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) process. 
 
 ## How to trigger a new build
 
